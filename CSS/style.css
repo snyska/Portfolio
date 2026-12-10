@@ -39,7 +39,6 @@ footer {
   background-color: var(--header-footer);
 }
 
-/* Liens hors boutons */
 a:not(.btn) {
   color: var(--lien);
   text-decoration: none;
@@ -50,13 +49,15 @@ a:not(.btn):hover {
   color: #ffffff;
 }
 
-/* Cartes (même fond sur toutes les cartes et sections encadrées) */
 .carte {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
   background-color: var(--carte-bg);
   color: #ffffff;
   border-color: rgba(255, 255, 255, 0.2) !important;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
-  justify-content: flex-start;
+  overflow: hidden;
 }
 
 .carte h2 {
@@ -65,16 +66,6 @@ a:not(.btn):hover {
 
 .carte .list-group {
   margin-top: 0.5rem;
-}
-
-
-.carte.projet {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-}
-
-.liste-haut {
   margin-bottom: auto;
 }
 
@@ -82,11 +73,19 @@ a:not(.btn):hover {
   background-color: var(--carte-secondaire-bg);
 }
 
-/* Présentation sur l'accueil (Flexbox photo + texte) */
+.liste-haut {
+  margin-bottom: auto;
+}
+
 .presentation {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 16px;
+}
+
+.presentation p {
+  flex: 1 1 180px;
 }
 
 .photo-profil {
@@ -97,7 +96,6 @@ a:not(.btn):hover {
   flex-shrink: 0;
 }
 
-/* Listes transparentes à l'intérieur des cartes */
 .list-group,
 .list-group-item {
   --bs-list-group-bg: transparent;
@@ -108,13 +106,13 @@ a:not(.btn):hover {
   border-color: rgba(255, 255, 255, 0.15);
 }
 
-/* Tableau en texte blanc */
 .table,
 table {
   --bs-table-bg: transparent;
   --bs-table-color: #ffffff;
   --bs-table-border-color: rgba(255, 255, 255, 0.2);
   color: #ffffff;
+  max-width: 100%;
 }
 
 .table th,
@@ -130,29 +128,18 @@ th {
   color: var(--lien);
 }
 
-/* Formulaire en colonne avec bouton aligné à droite */
 .formulaire-contact {
   display: flex;
   flex-direction: column;
 }
 
-/* Message affiché par JavaScript */
-.message-visible {
-  padding: 0.75rem 1rem;
-  border-radius: 0.5rem;
-  background-color: rgba(13, 153, 255, 0.16);
-  border: 1px solid #0d99ff;
-  color: #ffffff;
-}
-
 .contenu-carte img {
   width: 100%;
   height: 400px;
-  object-fit: cover;
+  object-fit: contain;
+  background-color: rgba(0, 0, 0, 0.35);
   display: block;
 }
-
-/* Boutons contour Primary et Accent */
 .btn-outline-primary,
 .nav-link.btn-outline-primary {
   --bs-btn-color: #0d99ff;
@@ -212,8 +199,7 @@ input[type="radio"] {
   accent-color: var(--lien);
 }
 
-/* Adaptation mobile (en bas du fichier comme vu en cours) */
-@media (max-width: 768px) {
+@media (max-width: 992px) {
   header .container {
     flex-direction: column;
     align-items: flex-start;
