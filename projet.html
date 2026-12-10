@@ -3,53 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projets</title>
+    <title>Projets - Léo Knockaert</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-    <header>
-        <h1>Mon Portfolio</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="projet.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <header class="p-3 mb-4 border-bottom">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <h1 class="h3 mb-0">Mes Projets</h1>
+            <nav>
+                <ul class="nav gap-3">
+                    <li class="nav-item"><a class="btn btn-outline-accent nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-accent nav-link active" href="projet.html">Projets</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-accent nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <!-- Ajout de la classe conteneur-articles ici -->
-        <section class="conteneur-articles">
-            <article class="projet" id="projet1">
-                <div>
-                    <H2>Shifumi</H2><br>
-                    <P>Coder en C <a href="https://github.com/snyska/shifumi/blob/main/shifumi_main.c" target="_blank">voir &rarr;</a></P>
-                    <p>Coder en Python <a href="https://github.com/snyska/shifumi/blob/main/shifumi.py" target="_blank">voir &rarr;</a></p>
-                </div>
-            </article>
+    <main class="container my-4">
+        <section class="row g-4">
+            <div class="col-12 col-md-4">
+                <article class="carte projet p-4 border rounded h-100">
+                    <div>
+                        <h2>Shifumi</h2>
+                        <p>Jeu Pierre-Feuille-Ciseaux en ligne de commande contre l'ordinateur avec gestion des scores.</p>
+                        <p><strong>Technologies :</strong> C, Python</p>
+                    </div>
+                    <div class="d-flex gap-3 mt-auto">
+                        <a href="https://github.com/snyska/shifumi/blob/main/shifumi_main.c" target="_blank">Code C &rarr;</a>
+                        <a href="https://github.com/snyska/shifumi/blob/main/shifumi.py" target="_blank">Code Python &rarr;</a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="projet" id="projet2">
-                <div>
-                    <h2>Morpion</h2><br>
-                    <p>Coder en C <a href="https://github.com/snyska/morpion/blob/main/morpion_main.c" target="_blank">voir &rarr;</a></p>
-                    <p>Coder en python <a href="https://github.com/snyska/morpion/blob/main/morpion.py" target="_blank">voir &rarr;</a></p>
-                </div>
-            </article>
+            <div class="col-12 col-md-4">
+                <article class="carte carte-secondaire projet p-4 border rounded h-100">
+                    <div>
+                        <h2>Morpion</h2>
+                        <p>Jeu du Morpion (Tic-Tac-Toe) sur grille 3x3 avec détection automatique de victoire ou d'égalité.</p>
+                        <p><strong>Technologies :</strong> C, Python</p>
+                    </div>
+                    <div class="d-flex gap-3 mt-auto">
+                        <a href="https://github.com/snyska/morpion/blob/main/morpion_main.c" target="_blank">Code C &rarr;</a>
+                        <a href="https://github.com/snyska/morpion/blob/main/morpion.py" target="_blank">Code Python &rarr;</a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="projet" id="projet3">
-                <div>
-                    <h2>Master Mind</h2><br>
-                    <p>Coder en C <a href="https://github.com/snyska/Master-Mind/blob/main/Master_Mind_main.c" target="_blank">voir &rarr;</a></p>
-                    <p>Coder en python <a href="https://github.com/snyska/Master-Mind/blob/main/master%20mind.py" target="_blank">voir &rarr;</a></p>
-                </div>
-            </article>
+            <div class="col-12 col-md-4">
+                <article class="carte projet p-4 border rounded h-100">
+                    <div>
+                        <h2>Master Mind</h2>
+                        <p>Jeu de déduction logique où le joueur doit retrouver une combinaison secrète en un nombre limité d'essais.</p>
+                        <p><strong>Technologies :</strong> C, Python</p>
+                    </div>
+                    <div class="d-flex gap-3 mt-auto">
+                        <a href="https://github.com/snyska/Master-Mind/blob/main/Master_Mind_main.c" target="_blank">Code C &rarr;</a>
+                        <a href="https://github.com/snyska/Master-Mind/blob/main/master%20mind.py" target="_blank">Code Python &rarr;</a>
+                    </div>
+                </article>
+            </div>
         </section>
-
     </main>
 
-    <footer>
-        <p>Portfolio - Léo Knockaert - 2026 <a href="https://github.com/snyska" target="_blank">voir &rarr;</a></p>
+    <footer class="p-3 mt-4 border-top text-center">
+        <p class="mb-0">Portfolio - Léo Knockaert - 2026 <a href="https://github.com/snyska" target="_blank">GitHub &rarr;</a></p>
     </footer>
 </body>
 </html>
